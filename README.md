@@ -57,6 +57,7 @@
  ┃ ┗ 🎧 Lofi Workspace            ➜ Cozy Next.js + Web Audio API focus & ambient sound workspace
  ┃
  ┗ 📁 Headless Automation & Workflow Orchestration
+   ┣ 📺 HOME TV Launcher          ➜ Lightweight zero-GNOME 10-foot Linux TV UI & 1-button headless toggle
    ┣ 🖥️ Desktop GUI Automator     ➜ Monitor hotplug listener & dynamic headless/GUI switcher
    ┣ 🎬 Video Processing Pipeline ➜ Batch FFmpeg compositor with VAAPI GPU hardware acceleration
    ┣ 📱 TikTok Auto Uploader      ➜ Headless TikTok video publisher with persistent sessions
@@ -67,6 +68,7 @@
 
 | Repository | Focus | Details |
 |:---|:---|:---|
+| [**HOME TV Launcher**](https://github.com/lZXGl/home-tv-launcher) | Linux HTPC / X11 | Zero-GNOME Openbox 10-foot TV launcher with 100% D-pad control, `1.1s` native Jellyfin TV mode, VacuumTube, floating vertical Volume OSD, and 1-button headless terminal toggle. |
 | [**EksaCompanion**](https://github.com/lZXGl/EksaCompanion) | Native Windows / Hardware DSP | **v1.2.0** Native C# WPF system-tray companion for EKSA E910 5.8GHz headset with true 10-band biquad hardware DSP EQ, WASAPI active battery tracking, and Windows 11 Fluent tray icon. |
 | [**Loppo**](https://github.com/lZXGl/Loppo) | Social Community | Modern discussion platform with decoupled modular architecture, Supabase PostgreSQL RLS, and Next.js support. |
 | [**Homelab-Command-Center**](https://github.com/lZXGl/Homelab-Command-Center) | Server Dashboard | **v1.2.0** 4 color-only themes (Default, Crimson, Violet, Graphite), live 2s CPU/RAM task inspector, combined GPU/Disks telemetry, execution Log/Screenshot viewer, and container watchdog. |
